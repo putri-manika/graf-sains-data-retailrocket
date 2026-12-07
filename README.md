@@ -1,4 +1,4 @@
-# UTS Graf Sains Data: Rekomendasi RetailRocket dengan Neo4j (AuraDB)
+# Rekomendasi RetailRocket dengan Neo4j (AuraDB)
 
 ## Identitas
 
